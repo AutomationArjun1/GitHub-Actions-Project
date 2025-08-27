@@ -18,6 +18,6 @@ jobs:
           distribution: 'temurin'
           cache: maven
 
-      # ✅ Run Maven build & tests
+      # ✅  Run Maven build & tests
       - name: Build & Test with Maven
         run: mvn -B clean test --file pom.xml
